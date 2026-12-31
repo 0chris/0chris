@@ -2,7 +2,7 @@
 
 ![Designing resilient systems. Growing engineering teams.](assets/cover.png)
 
-I’m a Solutions Architect at Vodafone in Portugal. I design and review the architecture of six applications and lead two development teams and a DevOps team.
+I’m a Solutions Architect at Vodafone in Portugal. I design and review the architecture of several applications and lead three development/devops teams.
 
 One of our systems handles thousands of transactions per second. A question I spend a lot of time on is how to keep services available during upgrades without paying for more infrastructure than we need.
 
